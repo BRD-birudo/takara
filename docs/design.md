@@ -92,7 +92,7 @@ takara/
 |---|---|---|
 | `takara.score` | 自由に使う値 | プレイヤーごとの得点。画面右に表示する |
 | `takara.config` | 自由に使う値 | `#time` 制限時間（秒）、`#size` フィールドの一辺（マス）、`#clean_per_tick` 片付けで1 tick に実行する `fill` の回数 |
-| `takara.state` | 自由に使う値 | `#running` 試合中か、`#timer` 残り秒数、`#tick` 20まで数える、`#count` 宝の数、`#clean` 片付けの進み具合 |
+| `takara.state` | 自由に使う値 | `#running` 試合中か、`#timer` 残り秒数、`#tick_count` 20まで数える、`#count` 宝の数、`#clean` 片付けの進み具合 |
 | `takara.deaths` | 死んだ回数の統計 | 増えたら「倒された」と分かる |
 | `takara.leave` | ゲームを抜けた回数の統計（`leave_game`） | 増えていたら「戻ってきた」と分かる |
 
