@@ -5,3 +5,13 @@ worldborder center ~ ~
 execute store result storage takara:macro size int 1 run scoreboard players get #size takara.config
 
 function takara:border with storage takara:macro
+
+
+gamerule keep_inventory false
+gamerule spawn_monsters false
+time set day
+gamerule advance_time false
+gamerule pvp true
+
+scoreboard players reset * takara.score
+scoreboard players reset * takara.deaths
