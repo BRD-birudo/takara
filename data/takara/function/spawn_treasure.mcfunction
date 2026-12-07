@@ -1,0 +1,1 @@
+execute at @e[type=marker,tag=takara.center,limit=1] run summon item ~ ~1 ~ {Item:{id:"minecraft:golden_sword",count:1,components:{"minecraft:unbreakable":{},"minecraft:custom_data":{takara:item}}}}
