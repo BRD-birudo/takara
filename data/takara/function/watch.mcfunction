@@ -4,3 +4,5 @@ execute unless entity @a[tag=takara.holder] unless entity @e[type=item,tag=takar
 
 execute store result score #count takara.state if entity @e[type=item,tag=takara.treasure]
 execute as @a[tag=takara.holder] run function takara:count_held
+
+execute if score #count takara.state matches 2.. run function takara:reset_treasure
