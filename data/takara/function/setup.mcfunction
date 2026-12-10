@@ -15,3 +15,5 @@ gamerule pvp true
 
 scoreboard players reset * takara.score
 scoreboard players reset * takara.deaths
+
+scoreboard objectives setdisplay sidebar takara.score
