@@ -17,3 +17,5 @@ scoreboard players reset * takara.score
 scoreboard players reset * takara.deaths
 
 scoreboard objectives setdisplay sidebar takara.score
+
+execute as @e[type=item] if items entity @s contents *[custom_data={takara:item}] run kill @s
