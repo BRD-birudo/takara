@@ -1,3 +1,6 @@
+execute at @e[type=marker,tag=takara.center,limit=1] run spreadplayers ~ ~ 5 40 false @a
+
+
 clear @a
 
 execute as @a run function takara:kit
