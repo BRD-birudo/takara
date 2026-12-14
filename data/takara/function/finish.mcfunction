@@ -1,4 +1,4 @@
-scoreboard players set #running takara.state 0
+function takara:end_game
 
 tag @a remove takara.winner
 
@@ -12,8 +12,3 @@ execute if score #max takara.state matches 1.. run title @a title {selector:"@a[
 
 execute if score #max takara.state matches 0 run title @a title "優勝者なし"
 
-clear @a *[custom_data={takara:item}]
-
-execute as @e[type=item] if items entity @s contents *[custom_data={takara:item}] run kill @s
-
-gamerule pvp false
