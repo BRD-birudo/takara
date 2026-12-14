@@ -1,0 +1,1 @@
+execute at @e[type=marker,tag=takara.center,limit=1] run fill ~-48 ~ ~-48 ~48 ~2 ~48 air replace red_wool
