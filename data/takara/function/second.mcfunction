@@ -14,3 +14,5 @@ scoreboard players remove #timer takara.state 1
 title @a actionbar {score:{name:"#timer",objective:"takara.state"}}
 
 execute if score #timer takara.state matches 0 run function takara:finish
+
+execute as @e[type=player,scores={takara.deaths=1..}] run function takara:respawn
