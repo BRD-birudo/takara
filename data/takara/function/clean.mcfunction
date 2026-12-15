@@ -1,1 +1,6 @@
-execute at @e[type=marker,tag=takara.center,limit=1] run fill ~-48 ~ ~-48 ~48 ~2 ~48 air replace red_wool
+
+kill @e[type=marker,tag=takara.cursor]
+execute at @e[type=marker,tag=takara.center] run summon marker ~ ~-10 ~ {Tags:["takara.cursor"]}
+scoreboard players set #layer takara.state 20
+function takara:clean_layer
+kill @e[type=marker,tag=takara.cursor]
