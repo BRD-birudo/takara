@@ -1,5 +1,7 @@
 function takara:clean
 
+gamemode adventure @a
+
 execute at @e[type=marker,tag=takara.center,limit=1] run spreadplayers ~ ~ 5 40 false @a
 
 clear @a
